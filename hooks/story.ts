@@ -3,26 +3,35 @@ import type { Chapter } from "@/types/story";
 export const CHAPTERS: Chapter[] = [
   {
     mark: "I",
-    title: "The Forest of the Scavenger",
-    line: "She crosses the dark forest in the rain and reaches locker 3546.",
+    title: "huellas",
     src: "/story/forest.mp4",
     poster: "/story/forest.jpg",
-    state: "ready",
   },
   {
     mark: "II",
-    title: "The light on the ground",
-    line: "A red light in the leaves is a board that still answers. Something small checks who takes it.",
-    src: null,
-    poster: null,
-    state: "making",
-  },
-  {
-    mark: "M",
-    title: "Manhwa",
-    line: "The same story as pages, for devices that cannot play video.",
-    src: null,
-    poster: null,
-    state: "later",
+    title: "أرض نوري",
+    src: "/story/light.mp4",
+    poster: "/story/light.jpg",
   },
 ];
+
+export const clock = (seconds: number) => {
+  const whole = Math.max(0, Math.floor(seconds || 0));
+  return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, "0")}`;
+};
+
+export const recall = (mark: string) => {
+  try {
+    return Number(window.localStorage.getItem(`fots:${mark}`)) || 0;
+  } catch {
+    return 0;
+  }
+};
+
+export const keep = (mark: string, seconds: number) => {
+  try {
+    window.localStorage.setItem(`fots:${mark}`, String(Math.floor(seconds)));
+  } catch {
+    return;
+  }
+};

@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 
-const KEY = "idm-world-set";
+const KEY = "fots-set";
 
 export const useSet = (known: string[]) => {
   const [chosen, setChosen] = useState<string[]>([]);

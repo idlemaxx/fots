@@ -28,9 +28,9 @@ export const drawWindow = (ctx: CanvasRenderingContext2D, wide: number, high: nu
       ctx.fillStyle = glow;
       ctx.fillRect(row.x, row.y, row.wide, row.high);
     }
-    ctx.fillStyle = "rgba(255,45,212,0.5)";
+    ctx.fillStyle = row.off ? "rgba(255,45,212,0.16)" : "rgba(255,45,212,0.5)";
     ctx.fillText(row.label, row.x + type * 0.45 + 2, row.y + row.high / 2 + 2);
-    ctx.fillStyle = "#ffffff";
+    ctx.fillStyle = row.off ? "rgba(255,255,255,0.3)" : "#ffffff";
     ctx.fillText(row.label, row.x + type * 0.45, row.y + row.high / 2 + 1);
   });
 

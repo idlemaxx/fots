@@ -2,6 +2,7 @@ export interface Choice {
   key: string;
   label: string;
   href?: string;
+  off?: boolean;
 }
 
 export interface Row {
@@ -11,4 +12,5 @@ export interface Row {
   high: number;
   label: string;
   on: boolean;
+  off: boolean;
 }

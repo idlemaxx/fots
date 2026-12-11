@@ -19,6 +19,7 @@ export default function Menu({ choices, pick, className = "" }: { choices: Choic
       if (event.key === "ArrowUp") setAt((now) => (now + choices.length - 1) % choices.length);
       if (event.key === "Enter") {
         const choice = choices[at];
+        if (choice.off) return;
         if (choice.href) window.open(choice.href, "_blank", "noopener");
         else pick(choice.key);
       }
@@ -54,7 +55,7 @@ export default function Menu({ choices, pick, className = "" }: { choices: Choic
       const type = parseFloat(getComputedStyle(box).fontSize);
       const rows = Array.from(box.querySelectorAll<HTMLElement>("[data-row]")).map((row, index) => {
         const place = row.getBoundingClientRect();
-        return { x: Math.round(place.left - area.left), y: Math.round(place.top - area.top), wide: Math.round(place.width), high: Math.round(place.height), label: choices[index].label, on: index === at };
+        return { x: Math.round(place.left - area.left), y: Math.round(place.top - area.top), wide: Math.round(place.width), high: Math.round(place.height), label: choices[index].label, on: index === at, off: Boolean(choices[index].off) };
       });
       drawWindow(ctx, wide, high, rows, type);
     };
@@ -74,7 +75,7 @@ export default function Menu({ choices, pick, className = "" }: { choices: Choic
               {choice.label}
             </a>
           ) : (
-            <button key={choice.key} data-row type="button" onMouseEnter={() => setAt(index)} onFocus={() => setAt(index)} onClick={() => pick(choice.key)} className={look}>
+            <button key={choice.key} data-row type="button" onMouseEnter={() => setAt(index)} onFocus={() => setAt(index)} onClick={() => (choice.off ? undefined : pick(choice.key))} className={look}>
               {choice.label}
             </button>
           );
