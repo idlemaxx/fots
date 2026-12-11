@@ -1,7 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { Device, PortFile, Reach } from "@/types/device";
-import { PORTS } from "@/hooks/site";
 
 const ticks = (text: string) => Array.from(text.matchAll(/`([^`]+)`/g)).map((found) => found[1]);
 
@@ -66,7 +65,7 @@ const parse = (name: string, text: string): Device => {
 };
 
 export const readPorts = (): Device[] => {
-  const root = path.resolve(process.cwd(), "..", PORTS);
+  const root = path.resolve(process.cwd(), "ports");
   return fs
     .readdirSync(root, { withFileTypes: true })
     .filter((entry) => entry.isDirectory() && !entry.name.startsWith("_") && entry.name !== "soft")

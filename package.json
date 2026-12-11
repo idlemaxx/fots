@@ -1,10 +1,10 @@
 {
-  "name": "idm-world",
+  "name": "fots",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "NEXT_TELEMETRY_DISABLED=1 next dev -H 127.0.0.1 -p 3003",
-    "prebuild": "mkdir -p public/devices && cp ../inventory/drawings/*.svg public/devices/",
+    "sync": "mkdir -p public/devices ports && cp ../inventory/drawings/*.svg public/devices/ && rsync -am --include='*/' --include='/*/README.md' --exclude='*' ../core/idm/ports/machines/ ports/",
     "build": "NEXT_TELEMETRY_DISABLED=1 next build"
   },
   "dependencies": {
