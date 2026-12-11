@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 76.9 152.2" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, monospace">
+  <rect x="0" y="0" width="70.9" height="146.2" rx="7" stroke-width="0.975"/>
+  <circle cx="35.5" cy="13.5" r="1.6" stroke-width="0.39"/>
+  <rect x="3" y="9" width="64.9" height="125" rx="5.192" stroke-width="0.487"/>
+  <text x="35.45" y="71.5" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">screen</text>
+  <rect x="67.9" y="38" width="3" height="34" rx="0.24" stroke-width="0.487"/>
+  <text x="69.4" y="55" font-size="1.994" transform="rotate(-90 69.4 55)" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">buttons</text>
+  <rect x="0" y="30" width="3" height="20" rx="0.24" stroke-width="0.487"/>
+  <text x="1.5" y="40" font-size="1.994" transform="rotate(-90 1.5 40)" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">SIM tray</text>
+  <rect x="46" y="142.2" width="14" height="4" rx="0.32" stroke-width="0.487"/>
+  <text x="53" y="144.2" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">speaker</text>
+  <rect x="29" y="142.2" width="13" height="4" rx="0.32" stroke-width="0.487"/>
+  <text x="35.5" y="144.2" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">USB</text>
+  <rect x="27" y="2.5" width="17" height="3" rx="0.24" stroke-width="0.487"/>
+  <text x="35.5" y="4" font-size="1.994" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">earpiece</text>
+  <rect x="32.5" y="10.5" width="6" height="6" rx="0.48" stroke-width="0.487"/>
+  <rect x="10" y="142.2" width="9" height="4" rx="0.32" stroke-width="0.487"/>
+  <text x="14.5" y="144.2" font-size="1.462" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">earphones</text>
+  <rect x="47" y="2.5" width="8" height="3" rx="0.24" stroke-width="0.487"/>
+  <rect x="22" y="142.2" width="5" height="4" rx="0.32" stroke-width="0.487"/>
+  <text x="24.5" y="144.2" font-size="1.994" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">mic</text>
+</svg>

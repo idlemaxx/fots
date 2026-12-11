@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 324.6 233.2" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, monospace">
+  <rect x="0" y="0" width="312.6" height="221.2" rx="8" stroke-width="2.084"/>
+  <text x="156.3" y="12" font-size="5" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">hinge</text>
+  <rect x="2" y="2" width="308.6" height="217.2" rx="17.376" stroke-width="1.042"/>
+  <text x="156.3" y="110.6" font-size="5.684" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">bottom case</text>
+</svg>

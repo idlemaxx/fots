@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 76.9 152.2" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, monospace">
+  <rect x="0" y="0" width="70.9" height="146.2" rx="7" stroke-width="0.975"/>
+  <rect x="8" y="52" width="54.9" height="72" rx="4.392" stroke-width="0.487"/>
+  <text x="35.45" y="88" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">battery</text>
+  <rect x="4" y="6.5" width="62.9" height="44" rx="3.52" stroke-width="0.487"/>
+  <text x="35.45" y="28.5" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">main board</text>
+  <rect x="8" y="128" width="54.9" height="12" rx="0.96" stroke-width="0.487"/>
+  <text x="35.45" y="134" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">software</text>
+  <rect x="6" y="8" width="26" height="22" rx="1.76" stroke-width="0.487"/>
+  <text x="19" y="19" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">main chip</text>
+  <rect x="36" y="8" width="28" height="12" rx="0.96" stroke-width="0.487"/>
+  <text x="50" y="14" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">storage</text>
+  <rect x="6" y="1.5" width="58.9" height="4.5" rx="0.36" stroke-width="0.487"/>
+  <text x="35.45" y="3.75" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">antennas</text>
+  <rect x="6" y="32" width="26" height="9" rx="0.72" stroke-width="0.487"/>
+  <text x="19" y="36.5" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">memory</text>
+  <rect x="36" y="22" width="13" height="9" rx="0.72" stroke-width="0.487"/>
+  <text x="42.5" y="26.5" font-size="1.994" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">Wi-Fi BT</text>
+  <rect x="51" y="22" width="13" height="9" rx="0.72" stroke-width="0.487"/>
+  <text x="57.5" y="26.5" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">GNSS FM</text>
+  <rect x="36" y="33" width="13" height="8" rx="0.64" stroke-width="0.487"/>
+  <text x="42.5" y="37" font-size="1.462" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">power chip</text>
+  <rect x="51" y="33" width="13" height="8" rx="0.64" stroke-width="0.487"/>
+  <text x="57.5" y="37" font-size="1.462" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">audio chip</text>
+  <rect x="6" y="43" width="12" height="6" rx="0.48" stroke-width="0.487"/>
+  <text x="12" y="46" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">accel</text>
+  <rect x="52" y="43" width="12" height="6" rx="0.48" stroke-width="0.487"/>
+  <text x="58" y="46" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">motor</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 76.9 152.2" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, monospace">
+  <rect x="0" y="0" width="70.9" height="146.2" rx="7" stroke-width="0.975"/>
+  <circle cx="12.5" cy="14.5" r="3" stroke-width="0.39"/>
+  <circle cx="12.5" cy="25.5" r="2.2" stroke-width="0.39"/>
+  <text x="35.5" y="92" font-size="4" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">SAMSUNG</text>
+  <rect x="4" y="44" width="62.9" height="96" rx="5.032" stroke-width="0.487"/>
+  <text x="35.45" y="92" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">back cover</text>
+  <rect x="8" y="10" width="9" height="9" rx="0.72" stroke-width="0.487"/>
+  <text x="12.5" y="14.5" font-size="1.994" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">13 MP</text>
+  <rect x="8" y="21" width="9" height="9" rx="0.72" stroke-width="0.487"/>
+  <text x="12.5" y="25.5" font-size="2.658" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">2 MP</text>
+  <rect x="8" y="32" width="9" height="6" rx="0.48" stroke-width="0.487"/>
+  <text x="12.5" y="35" font-size="1.994" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">flash</text>
+</svg>

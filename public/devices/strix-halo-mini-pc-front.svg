@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 176 93.5" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, monospace">
+  <rect x="0" y="0" width="168" height="85.5" rx="6" stroke-width="1.12"/>
+  <path d="M14 14 L120 14" stroke-width="0.448"/>
+  <path d="M14 17.5 L120 17.5" stroke-width="0.448"/>
+  <path d="M14 21 L120 21" stroke-width="0.448"/>
+  <path d="M14 24.5 L120 24.5" stroke-width="0.448"/>
+  <path d="M14 28 L120 28" stroke-width="0.448"/>
+  <path d="M14 31.5 L120 31.5" stroke-width="0.448"/>
+  <path d="M14 35 L120 35" stroke-width="0.448"/>
+  <path d="M14 38.5 L120 38.5" stroke-width="0.448"/>
+  <path d="M14 42 L120 42" stroke-width="0.448"/>
+  <circle cx="147" cy="41" r="5" stroke-width="0.448"/>
+  <rect x="2" y="2" width="164" height="81.5" rx="6.52" stroke-width="0.56"/>
+  <text x="84" y="42.75" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">chassis</text>
+  <rect x="140" y="34" width="14" height="14" rx="1.12" stroke-width="0.56"/>
+  <text x="147" y="41" font-size="1.68" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">power button</text>
+  <rect x="36" y="54.5" width="15" height="7" rx="0.56" stroke-width="0.56"/>
+  <text x="43.5" y="58" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">USB-A</text>
+  <rect x="18" y="56" width="12" height="5" rx="0.4" stroke-width="0.56"/>
+  <text x="24" y="58.5" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">USB-C</text>
+  <rect x="58" y="55" width="6" height="6" rx="0.48" stroke-width="0.56"/>
+  <text x="61" y="58" font-size="1.68" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">audio</text>
+</svg>

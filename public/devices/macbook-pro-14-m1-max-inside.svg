@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 324.6 233.2" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, monospace">
+  <rect x="0" y="0" width="312.6" height="221.2" rx="8" stroke-width="2.084"/>
+  <text x="156.3" y="217.2" font-size="4" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">front edge</text>
+  <rect x="10" y="104" width="292.6" height="110" rx="8.8" stroke-width="1.042"/>
+  <text x="156.3" y="159" font-size="5.684" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">battery</text>
+  <rect x="60" y="14" width="192.6" height="84" rx="6.72" stroke-width="1.042"/>
+  <text x="156.3" y="56" font-size="5.684" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">logic board</text>
+  <rect x="10" y="14" width="46" height="62" rx="3.68" stroke-width="1.042"/>
+  <text x="33" y="45" font-size="5.684" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">fan</text>
+  <rect x="256.6" y="14" width="46" height="62" rx="3.68" stroke-width="1.042"/>
+  <text x="279.6" y="45" font-size="5.684" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">fan</text>
+  <rect x="10" y="3" width="292.6" height="9" rx="0.72" stroke-width="1.042"/>
+  <text x="156.3" y="7.5" font-size="5.684" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">heat sink</text>
+</svg>

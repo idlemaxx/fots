@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 54.8 26.86" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, monospace">
+  <rect x="0" y="0" width="50.8" height="22.86" rx="2.54" stroke-width="0.339"/>
+  <circle cx="2.54" cy="21.018" r="1.1" stroke-width="0.135"/>
+  <circle cx="2.54" cy="1.905" r="1.1" stroke-width="0.135"/>
+  <circle cx="48.26" cy="2.54" r="1.25" stroke-width="0.135"/>
+  <circle cx="48.26" cy="20.32" r="1.25" stroke-width="0.135"/>
+  <circle cx="44.45" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="41.91" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="39.37" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="36.83" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="34.29" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="31.75" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="29.21" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="26.67" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="24.13" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="21.59" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="19.05" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="16.51" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="13.97" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="11.43" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="8.89" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="6.35" cy="21.59" r="0.5" stroke-width="0.135"/>
+  <circle cx="34.29" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <circle cx="31.75" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <circle cx="29.21" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <circle cx="26.67" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <circle cx="24.13" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <circle cx="21.59" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <circle cx="19.05" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <circle cx="16.51" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <circle cx="13.97" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <circle cx="11.43" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <circle cx="8.89" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <circle cx="6.35" cy="1.27" r="0.5" stroke-width="0.135"/>
+  <rect x="10.709" y="4.357" width="26.6" height="14.4" rx="0" stroke-width="0.135" stroke-dasharray="0.542 0.406"/>
+  <circle cx="6.35" cy="11.43" r="1" stroke-width="0.135"/>
+  <circle cx="43.18" cy="18.415" r="1" stroke-width="0.135"/>
+  <circle cx="43.18" cy="4.445" r="1" stroke-width="0.135"/>
+  <circle cx="43.18" cy="11.43" r="1" stroke-width="0.135"/>
+  <rect x="8.509" y="2.757" width="31" height="17.6" rx="1.408" stroke-width="0.169"/>
+  <text x="24.009" y="11.557" font-size="0.924" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">DISP1</text>
+  <rect x="5.08" y="20.803" width="40.157" height="1.574" rx="0.126" stroke-width="0.169"/>
+  <text x="25.158" y="21.59" font-size="0.924" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">JP1</text>
+  <rect x="5.563" y="0.483" width="29.997" height="1.574" rx="0.126" stroke-width="0.169"/>
+  <text x="20.561" y="1.27" font-size="0.924" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">JP3</text>
+  <rect x="46.26" y="0.54" width="4" height="4" rx="0.32" stroke-width="0.169"/>
+  <text x="48.26" y="2.54" font-size="0.924" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">U$31</text>
+  <rect x="46.26" y="18.32" width="4" height="4" rx="0.32" stroke-width="0.169"/>
+  <text x="48.26" y="20.32" font-size="0.924" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">U$32</text>
+  <rect x="4.825" y="8.957" width="3.05" height="4.946" rx="0.244" stroke-width="0.169"/>
+  <text x="6.35" y="11.43" font-size="0.924" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">SW4</text>
+  <rect x="40.707" y="16.89" width="4.946" height="3.05" rx="0.244" stroke-width="0.169"/>
+  <text x="43.18" y="18.415" font-size="0.924" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">SW1</text>
+  <rect x="40.707" y="9.905" width="4.946" height="3.05" rx="0.244" stroke-width="0.169"/>
+  <text x="43.18" y="11.43" font-size="0.924" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">SW5</text>
+  <rect x="40.707" y="2.92" width="4.946" height="3.05" rx="0.244" stroke-width="0.169"/>
+  <text x="43.18" y="4.445" font-size="0.924" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">SW3</text>
+  <rect x="48.145" y="10.68" width="1.5" height="1.5" rx="0.12" stroke-width="0.169"/>
+  <text x="48.895" y="11.43" font-size="0.508" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">TP1</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 176 93.5" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, monospace">
+  <rect x="0" y="0" width="168" height="85.5" rx="6" stroke-width="1.12"/>
+  <path d="M100 10 L146 10" stroke-width="0.448"/>
+  <path d="M100 13.5 L146 13.5" stroke-width="0.448"/>
+  <path d="M100 17 L146 17" stroke-width="0.448"/>
+  <path d="M100 20.5 L146 20.5" stroke-width="0.448"/>
+  <path d="M100 24 L146 24" stroke-width="0.448"/>
+  <path d="M100 27.5 L146 27.5" stroke-width="0.448"/>
+  <rect x="2" y="2" width="164" height="81.5" rx="6.52" stroke-width="0.56"/>
+  <text x="3.222" y="4.688" font-size="2.444" fill="#111111" stroke="none">rear frame</text>
+  <rect x="8" y="8" width="62" height="14" rx="1.12" stroke-width="0.56"/>
+  <text x="39" y="15" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">Flex IO 1</text>
+  <rect x="8" y="63.5" width="62" height="14" rx="1.12" stroke-width="0.56"/>
+  <text x="39" y="70.5" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">Flex IO 2</text>
+  <rect x="128" y="30" width="26" height="18" rx="1.44" stroke-width="0.56"/>
+  <text x="141" y="39" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">AC in</text>
+  <rect x="42" y="29" width="15" height="18" rx="1.2" stroke-width="0.56"/>
+  <text x="49.5" y="38" font-size="2.291" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">USB-A 10G</text>
+  <rect x="61" y="29" width="15" height="18" rx="1.2" stroke-width="0.56"/>
+  <text x="68.5" y="38" font-size="2.291" transform="rotate(-90 68.5 38)" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">USB-A 480M</text>
+  <rect x="80" y="30" width="16" height="14" rx="1.12" stroke-width="0.56"/>
+  <text x="88" y="37" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">RJ-45</text>
+  <rect x="100" y="70" width="22" height="6" rx="0.48" stroke-width="0.56"/>
+  <text x="111" y="73" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">latch</text>
+  <rect x="26" y="30" width="10" height="6.5" rx="0.52" stroke-width="0.56"/>
+  <text x="31" y="33.25" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">mDP</text>
+  <rect x="26" y="40" width="10" height="6.5" rx="0.52" stroke-width="0.56"/>
+  <text x="31" y="43.25" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">mDP</text>
+  <rect x="10" y="31" width="10" height="4.5" rx="0.36" stroke-width="0.56"/>
+  <text x="15" y="33.25" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">TB4</text>
+  <rect x="10" y="40" width="10" height="4.5" rx="0.36" stroke-width="0.56"/>
+  <text x="15" y="42.25" font-size="3.055" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">TB4</text>
+  <rect x="152" y="8" width="8" height="4" rx="0.32" stroke-width="0.56"/>
+  <text x="156" y="10" font-size="2.291" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">lock</text>
+  <rect x="122" y="53" width="4" height="4" rx="0.32" stroke-width="0.56"/>
+</svg>

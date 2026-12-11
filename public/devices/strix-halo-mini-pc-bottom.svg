@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 176 208" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, monospace">
+  <rect x="0" y="0" width="168" height="200" rx="6" stroke-width="1.333"/>
+  <text x="84" y="6" font-size="4" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">rear</text>
+  <text x="84" y="198" font-size="4" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">front</text>
+  <rect x="6" y="10" width="156" height="184" rx="12.48" stroke-width="0.667"/>
+  <text x="84" y="102" font-size="3.636" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">system board (underside)</text>
+  <rect x="100" y="24" width="22" height="30" rx="1.76" stroke-width="0.667"/>
+  <text x="111" y="39" font-size="3.636" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">WLAN M.2</text>
+  <rect x="10" y="70" width="8" height="50" rx="0.64" stroke-width="0.667"/>
+  <text x="14" y="95" font-size="3.636" transform="rotate(-90 14 95)" text-anchor="middle" dominant-baseline="middle" fill="#111111" stroke="none">antenna 2</text>
+</svg>
