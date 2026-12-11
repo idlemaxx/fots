@@ -92,7 +92,7 @@ export default function Player({ chapter, lift, className = "" }: { chapter: Cha
     setMute(false);
   };
 
-  const size = full ? "min(100vw, calc((100vh - 3.2em) * 0.5625))" : "min(94vw, calc((90vh - 3.2em) * 0.5625))";
+  const size = full ? "min(100vw, calc((100dvh - 4.6em) * 0.5625))" : "min(100%, calc((var(--room, 76dvh) - 4.6em) * 0.5625))";
   const key = "flex relative items-center justify-center h-[2em] min-w-[2em] px-[0.4em] cursor-pointer hover:bg-[#3a6bff]";
 
   return (
@@ -114,7 +114,10 @@ export default function Player({ chapter, lift, className = "" }: { chapter: Cha
               const video = event.currentTarget;
               setLong(video.duration);
               const left = recall(chapter.mark);
-              if (left > 3 && left < video.duration - 5) video.currentTime = left;
+              const from = left > 3 && left < video.duration - 5 ? left : 0;
+              video.currentTime = from;
+              saved.current = from;
+              setNow(from);
             }}
             onTimeUpdate={(event) => {
               const at = event.currentTarget.currentTime;
@@ -133,19 +136,19 @@ export default function Player({ chapter, lift, className = "" }: { chapter: Cha
             </span>
           )}
         </div>
-        <div className="flex relative flex-row items-center gap-[0.5em] h-[2.6em] mt-[0.6em] px-[0.4em] bg-[#101a7c]/90">
+        <div className="flex relative w-full h-[1.6em] mt-[0.4em] items-center cursor-pointer touch-none" onPointerDown={seek} onPointerMove={seek}>
+          <span className="flex relative w-full h-[0.7em] overflow-hidden bg-[#05083a]">
+            <span className="flex absolute left-0 top-0 h-full bg-[#f4f6f2]" style={{ width: `${long ? Math.min(1, Math.max(0, now / long)) * 100 : 0}%` }} />
+          </span>
+        </div>
+        <div className="flex relative flex-row items-center gap-[0.5em] h-[2.6em] px-[0.4em] bg-[#101a7c]/90">
           <button type="button" aria-label={on ? "pause" : "play"} onClick={toggle} className={key}>
             <svg viewBox="0 0 8 8" className="flex relative w-[1em] h-[1em]" shapeRendering="crispEdges">
               {on ? <path d="M1 1h2v6h-2zM5 1h2v6h-2z" fill="currentColor" /> : <path d="M2 1h1v1h2v1h1v2h-1v1h-2v1h-1z" fill="currentColor" />}
             </svg>
           </button>
-          <div className="flex relative flex-1 h-[2em] items-center cursor-pointer touch-none" onPointerDown={seek} onPointerMove={seek}>
-            <span className="flex relative w-full h-[0.5em] bg-[#05083a]">
-              <span className="flex absolute left-0 top-0 h-full bg-[#f4f6f2]" style={{ width: `${long ? (now / long) * 100 : 0}%` }} />
-            </span>
-          </div>
-          <span className="flex relative whitespace-nowrap">
-            {clock(now)} / {clock(long)}
+          <span className="flex relative flex-1 whitespace-nowrap">
+            {clock(long ? Math.min(now, long) : now)} / {clock(long)}
           </span>
           <button type="button" aria-label={mute ? "sound on" : "sound off"} onClick={() => setMute((was) => !was)} className={key}>
             <svg viewBox="0 0 8 8" className="flex relative w-[1em] h-[1em]" shapeRendering="crispEdges">

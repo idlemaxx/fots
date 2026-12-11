@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import type { Device } from "@/types/device";
 import { commandsFor } from "@/hooks/instructions";
 import { PORTS, repoLink, treeLink } from "@/hooks/site";
+import { FRAME, ITEM, LIST, PANEL } from "@/hooks/frame";
 
 const HEAD = "flex relative font-title font-black text-[0.95em] tracking-wide text-[#ffe93a]";
 const LINK = "underline break-all hover:text-[#39ff6a]";
@@ -36,10 +37,10 @@ export default function Machines({ devices, className = "" }: { devices: Device[
   const drawing = device.drawings[Math.min(view, device.drawings.length - 1)];
 
   return (
-    <div className={`flex flex-row items-stretch justify-center gap-[1.2em] w-[min(94vw,74em)] h-[82vh] font-sans text-[clamp(11px,1.05vw,16px)] leading-[1.3] text-[#e9ecff] ${className}`}>
-      <div className="library flex relative flex-col items-stretch gap-[0.5em] w-[12em] shrink-0 overflow-y-auto pr-[0.3em]">
+    <div className={`${FRAME} ${className}`}>
+      <div className={LIST}>
         {devices.map((each, index) => (
-          <button key={each.name} type="button" onClick={() => choose(index)} className={`flex relative flex-row items-center gap-[0.6em] p-[0.4em] text-left shrink-0 cursor-pointer hover:bg-[#3a6bff] ${index === at ? "bg-[#3a6bff]" : "bg-[#101a7c]/80"}`}>
+          <button key={each.name} type="button" onClick={() => choose(index)} className={`${ITEM} items-center cursor-pointer hover:bg-[#3a6bff] ${index === at ? "bg-[#3a6bff]" : "bg-[#101a7c]/80"}`}>
             <span className="flex relative w-[3.4em] h-[3.4em] shrink-0 items-center justify-center bg-[#05083a]">
               {each.drawings[0] && <img src={each.drawings[0].src} alt="" className="flex relative max-w-[86%] max-h-[86%] invert" />}
             </span>
@@ -51,7 +52,7 @@ export default function Machines({ devices, className = "" }: { devices: Device[
         ))}
       </div>
 
-      <div className="library flex relative flex-col flex-1 min-w-0 gap-[1em] p-[1em] overflow-y-auto bg-[#101a7c]/85">
+      <div className={`${PANEL} gap-[1em] overflow-y-auto`}>
         <div className="flex relative flex-row flex-wrap items-end justify-between gap-[0.6em]">
           <span className="flex relative font-title font-black text-[2.4em] leading-none">{device.name}</span>
           <span className="flex relative opacity-80">
@@ -61,7 +62,7 @@ export default function Machines({ devices, className = "" }: { devices: Device[
 
         {drawing && (
           <div className="flex relative flex-col gap-[0.4em]">
-            <div className="flex relative items-center justify-center h-[30vh] bg-[#05083a]">
+            <div className="flex relative items-center justify-center h-[30dvh] shrink-0 bg-[#05083a]">
               <img src={drawing.src} alt={`${device.name} ${drawing.view}`} className="flex relative max-w-[92%] max-h-[92%] invert" />
             </div>
             {device.drawings.length > 1 && (
