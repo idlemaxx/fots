@@ -7,6 +7,24 @@ export const VOLUMES: Volume[] = [
     folder: "/pages/ch01",
     count: 18,
   },
+  {
+    mark: "02",
+    title: "Переривчаста свідомість",
+    folder: "/pages/ch02",
+    count: 54,
+  },
+  {
+    mark: "03",
+    title: "Не турбувати",
+    folder: "/pages/ch03",
+    count: 27,
+  },
+  {
+    mark: "04",
+    title: "Місцеві спостереження",
+    folder: "/pages/ch04",
+    count: 21,
+  },
 ];
 
 export const leaves = (volume: Volume) =>
